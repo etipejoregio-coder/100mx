@@ -1,0 +1,23 @@
+ARREGLO 100 MEXICANOS DIJERON - CARA A CARA
+
+Este ZIP contiene el cambio para que:
+- Si pulsa un solo equipo, ese equipo gana el cara a cara.
+- Si ambos equipos pulsan dentro de una ventana de 60 milisegundos, se elige UN SOLO ganador al azar.
+- Nunca se muestran los dos equipos como ganadores.
+
+ARCHIVO QUE DEBES EDITAR:
+src/app.js
+
+INSTRUCCIONES:
+1. Haz una copia de seguridad de src/app.js.
+2. Abre src/app.js en GitHub y pulsa el lápiz para editar.
+3. Busca function loadQ(). Agrega clearFaceoffPending(); como primera instrucción dentro de esa función.
+4. Justo antes de function loadQ(), pega las variables y funciones auxiliares que vienen al principio de cambio_cara_a_cara.js.
+5. Busca las funciones function buzz(team, idx) y function resetBuzzers().
+6. Reemplaza ambas funciones completas por las versiones del archivo cambio_cara_a_cara.js.
+7. Guarda con Commit changes.
+8. Prueba: pulsa un equipo solo; después prueba pulsar ambos casi simultáneamente.
+
+NOTA:
+No reemplaces todo src/app.js con este archivo. Es únicamente el cambio que se integra en el archivo original.
+El tiempo de 60 ms se puede ajustar cambiando FACEOFF_WINDOW_MS.
